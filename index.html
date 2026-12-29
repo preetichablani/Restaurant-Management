@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>EMBER | A Modern Dining Experience</title>
+  <meta name="description" content="Discover EMBER, a modern restaurant serving handcrafted pizzas, burgers, pasta, starters, desserts and refreshing drinks.">
+  <meta name="keywords" content="restaurant, pizza, burger, pasta, fine dining, food, EMBER restaurant">
+  <meta name="theme-color" content="#11100e">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="loader" id="loader">
+    <div class="loader-logo">EMBER<span>.</span></div>
+    <div class="loader-line"><span></span></div>
+    <p>PREPARING SOMETHING DELICIOUS</p>
+  </div>
+
+  <header class="header" id="header">
+    <a href="#home" class="logo">EMBER<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      <span></span><span></span>
+    </button>
+
+    <nav class="navigation" id="navigation">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#about" class="nav-link">Our Story</a>
+      <a href="#menu" class="nav-link">Menu</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <a href="#menu" class="header-button">EXPLORE MENU <span>↗</span></a>
+  </header>
+
+  <main>
+
+    <!-- HOME PAGE -->
+    <section class="page active" id="home">
+
+      <section class="hero">
+        <div class="hero-image" id="heroImage"></div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+          <p class="eyebrow hero-eyebrow">GOOD FOOD. GREAT MOMENTS.</p>
+
+          <h1 id="heroTitle">
+            A taste worth<br>
+            <em>remembering.</em>
+          </h1>
+
+          <p class="hero-description" id="heroDescription">
+            Beautifully prepared food, bold flavours and moments
+            that deserve to be enjoyed.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#menu" class="gold-button">DISCOVER OUR MENU <span>↗</span></a>
+            <a href="#about" class="text-button">OUR STORY <span>→</span></a>
+          </div>
+        </div>
+
+        <div class="hero-counter">
+          <span id="slideNumber">01</span>
+          <div class="counter-line"><span id="counterProgress"></span></div>
+          <span>03</span>
+        </div>
+
+        <div class="hero-bottom">
+          <span>CRAFTED WITH PASSION</span>
+          <span>SCROLL TO EXPLORE ↓</span>
+        </div>
+      </section>
+
+    
+
+      <section class="intro section-pad">
+        <div class="intro-left reveal">
+          <p class="eyebrow">WELCOME TO EMBER</p>
+          <h2>Not just a meal.<br><em>A whole mood.</em></h2>
+        </div>
+
+        <div class="intro-right reveal">
+          <p>
+            We believe great food brings people together. From fresh
+            ingredients to carefully crafted recipes, every plate is
+            made to create a memorable experience.
+          </p>
+          <a href="#about" class="under-link">GET TO KNOW US <span>↗</span></a>
+        </div>
+      </section>
+
+      <section class="showcase section-pad">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">THE ART OF GOOD FOOD</p>
+            <h2>Made to make<br><em>you crave.</em></h2>
+          </div>
+          <p class="heading-note">A little bit of everything.<br>A whole lot of flavour.</p>
+        </div>
+
+        <div class="showcase-grid">
+          <a href="#menu" class="food-tile tile-large reveal">
+            <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1200&q=85" alt="Freshly prepared pizza">
+            <div class="tile-shade"></div>
+            <div class="tile-caption">
+              <span>01 / THE CLASSICS</span>
+              <h3>Pizza <span>↗</span></h3>
+            </div>
+          </a>
+
+          <a href="#menu" class="food-tile reveal">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=900&q=85" alt="Gourmet burger">
+            <div class="tile-shade"></div>
+            <div class="tile-caption">
+              <span>02 / BIG FLAVOUR</span>
+              <h3>Burgers <span>↗</span></h3>
+            </div>
+          </a>
+
+          <a href="#menu" class="food-tile reveal">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=900&q=85" alt="Italian pasta">
+            <div class="tile-shade"></div>
+            <div class="tile-caption">
+              <span>03 / COMFORT FOOD</span>
+              <h3>Pasta <span>↗</span></h3>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="featured section-pad">
+        <div class="featured-image reveal">
+          <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1200&q=85" alt="Freshly baked pizza">
+          <span class="image-stamp">MADE<br>FRESH</span>
+        </div>
+
+        <div class="featured-copy reveal">
+          <p class="eyebrow">A LITTLE SOMETHING SPECIAL</p>
+          <h2>Fresh from<br>the oven.<br><em>Full of love.</em></h2>
+          <p>
+            Golden crust, delicious toppings and flavours that come
+            together in every bite. Discover food made for sharing.
+          </p>
+          <a href="#menu" class="gold-button">EXPLORE THE MENU <span>↗</span></a>
+        </div>
+      </section>
+
+      <section class="popular section-pad">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">THE CROWD FAVOURITES</p>
+            <h2>Things you'll<br><em>love eating.</em></h2>
+          </div>
+          <a href="#menu" class="under-link">VIEW FULL MENU ↗</a>
+        </div>
+
+        <div class="popular-grid">
+          <article class="popular-card reveal">
+            <div class="popular-photo">
+              <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=800&q=85" alt="Grilled food platter">
+            </div>
+            <p>01 / STARTERS</p>
+            <h3>Little bites, big taste.</h3>
+          </article>
+
+          <article class="popular-card reveal">
+            <div class="popular-photo">
+              <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=800&q=85" alt="Creamy pasta">
+            </div>
+            <p>02 / PASTA</p>
+            <h3>Comfort in every fork.</h3>
+          </article>
+
+          <article class="popular-card reveal">
+            <div class="popular-photo">
+              <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=800&q=85" alt="Ice cream dessert">
+            </div>
+            <p>03 / DESSERTS</p>
+            <h3>Save room for sweet.</h3>
+          </article>
+        </div>
+      </section>
+
+      <section class="quote-section">
+        <p class="eyebrow">OUR KIND OF HAPPINESS</p>
+        <h2>Good food tastes<br>better when <em>shared.</em></h2>
+        <a href="#experience" class="text-button">DISCOVER THE EXPERIENCE →</a>
+      </section>
+
+      <section class="gallery section-pad">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">A GLIMPSE INTO EMBER</p>
+            <h2>Food, friends<br><em>and good times.</em></h2>
+          </div>
+        </div>
+
+        <div class="gallery-grid">
+          <img class="reveal" src="https://tse1.mm.bing.net/th/id/OIP.hgJlujWgyU_lmSd5qUqSSQHaE8?r=0&pid=Api&h=220&P=0" alt="Restaurant food">
+          <img class="reveal" src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=800&q=85" alt="Fresh salad">
+          <img class="reveal" src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=800&q=85" alt="Sweet dessert">
+          <img class="reveal" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=85" alt="Restaurant interior">
+        </div>
+      </section>
+    </section>
+
+    <!-- ABOUT PAGE -->
+    <section class="page inner-page" id="about">
+      <div class="inner-hero">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1800&q=85" alt="Restaurant dining">
+        <div class="inner-hero-shade"></div>
+        <div class="inner-hero-content">
+          <p class="eyebrow">A STORY MADE WITH FLAVOUR</p>
+          <h1>More than food.<br><em>It's a feeling.</em></h1>
+        </div>
+      </div>
+
+      <section class="about-story section-pad">
+        <div class="about-photo reveal">
+          <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=85" alt="Restaurant dining experience">
+        </div>
+        <div class="about-copy reveal">
+          <p class="eyebrow">THE EMBER STORY</p>
+          <h2>Created for<br><em>food lovers.</em></h2>
+          <p>
+            EMBER is built around one simple idea: good food should feel
+            special. We bring together familiar favourites, exciting
+            flavours and a welcoming atmosphere.
+          </p>
+          <p>
+            Every dish is an opportunity to share something delicious.
+            Whether it's a quick bite or a long evening with friends,
+            there's always a reason to gather around the table.
+          </p>
+        </div>
+      </section>
+
+      <section class="values-section section-pad">
+        <p class="eyebrow">WHAT WE BELIEVE IN</p>
+        <h2>Simple things.<br><em>Done beautifully.</em></h2>
+        <div class="values-grid">
+          <div class="value-card reveal"><span>01</span><h3>Fresh thinking</h3><p>Fresh ingredients and thoughtful preparation.</p></div>
+          <div class="value-card reveal"><span>02</span><h3>Bold flavours</h3><p>Food that feels exciting, satisfying and full of character.</p></div>
+          <div class="value-card reveal"><span>03</span><h3>Good moments</h3><p>A welcoming place for conversations and shared memories.</p></div>
+        </div>
+      </section>
+    </section>
+
+    <!-- MENU PAGE -->
+    <section class="page inner-page" id="menu">
+        
+      <div class="menu-banner">
+        
+        <p class="eyebrow">MADE FRESH. SERVED WITH LOVE.</p>
+         
+        <h1>Our <em>Menu.</em></h1>
+        <p>Find your favourite. Discover something new.</p>
+        
+      </div>
+
+      <section class="menu-section section-pad">
+        
+        <div class="menu-intro">
+          <p class="eyebrow">A TABLE FULL OF GOODNESS</p>
+          <h2>Explore the <em>flavours.</em></h2>
+        </div>
+         
+        <div class="menu-filters" id="menuFilters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="starters">Starters</button>
+          <button class="filter-btn" data-filter="pizza">Pizza</button>
+          <button class="filter-btn" data-filter="burgers">Burgers</button>
+          <button class="filter-btn" data-filter="pasta">Pasta</button>
+          <button class="filter-btn" data-filter="sandwiches">Sandwiches</button>
+          <button class="filter-btn" data-filter="sides">Sides</button>
+          <button class="filter-btn" data-filter="desserts">Desserts</button>
+          <button class="filter-btn" data-filter="drinks">Drinks</button>
+        </div>
+
+        <div class="menu-grid">
+
+          <article class="menu-card reveal" data-category="starters">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=700&q=85" alt="Garden salad">
+            <div><span>STARTERS</span><h3>Garden Fresh Salad</h3><p>Fresh greens, crisp vegetables and a light dressing.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="starters">
+            <img src="https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&w=700&q=85" alt="Loaded nachos">
+            <div><span>STARTERS</span><h3>Loaded Nachos</h3><p>Crunchy nachos with a delicious cheesy topping.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="starters">
+            <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=85" alt="Crispy starters">
+            <div><span>STARTERS</span><h3>Crispy Bites</h3><p>Golden, crunchy bites served with a dip.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=700&q=85" alt="Loaded veggie pizza">
+            <div><span>PIZZA</span><h3>Loaded Veggie Pizza</h3><p>Colourful vegetables, cheese and our signature sauce.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=700&q=85" alt="Margherita pizza">
+            <div><span>PIZZA</span><h3>Classic Margherita</h3><p>A timeless combination of tomato, basil and cheese.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="pizza">
+            <img src="https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=700&q=85" alt="Cheese pizza">
+            <div><span>PIZZA</span><h3>Four Cheese Pizza</h3><p>A rich and creamy blend of delicious cheeses.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="burgers">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=85" alt="Classic burger">
+            <div><span>BURGERS</span><h3>The Classic Burger</h3><p>A satisfying burger with fresh toppings and sauce.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="burgers">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.c93DXoRH-sUsyZUpiYp4vAHaHa?r=0&pid=Api&h=220&P=0" alt="Cheese burger">
+            <div><span>BURGERS</span><h3>Double Cheese Burger</h3><p>Double the cheese, double the deliciousness.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="burgers">
+            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=700&q=85" alt="Signature burger">
+            <div><span>BURGERS</span><h3>Signature Burger</h3><p>A flavour-packed favourite with a special sauce.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="pasta">
+            <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=85" alt="Herb pasta">
+            <div><span>PASTA</span><h3>Herb Penne Pasta</h3><p>Penne tossed with herbs and a rich sauce.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="pasta">
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=700&q=85" alt="Creamy pasta">
+            <div><span>PASTA</span><h3>Creamy Italian Pasta</h3><p>A creamy, comforting pasta with Italian-inspired flavours.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="pasta">
+            <img src="https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?auto=format&fit=crop&w=700&q=85" alt="Spaghetti">
+            <div><span>PASTA</span><h3>Classic Spaghetti</h3><p>Classic spaghetti with a rich tomato-style sauce.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="sandwiches">
+            <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=700&q=85" alt="Club sandwich">
+            <div><span>SANDWICHES</span><h3>Grilled Club Sandwich</h3><p>Toasted layers with fresh and tasty fillings.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="sandwiches">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.x_09p3U1afE5OsoGtXVo3QHaHa?r=0&pid=Api&h=220&P=0" alt="Grilled sandwich">
+            <div><span>SANDWICHES</span><h3>Cheese Melt Sandwich</h3><p>Golden toasted bread with a cheesy centre.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="sides">
+            <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=700&q=85" alt="French fries">
+            <div><span>SIDES</span><h3>Crispy French Fries</h3><p>Golden fries, crisp outside and soft inside.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="sides">
+            <img src="https://images.unsplash.com/photo-1630384060421-cb20d0e0649d?auto=format&fit=crop&w=700&q=85" alt="Potato wedges">
+            <div><span>SIDES</span><h3>Masala Potato Wedges</h3><p>Seasoned potato wedges with a tasty finish.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="desserts">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=700&q=85" alt="Ice cream">
+            <div><span>DESSERTS</span><h3>Ice Cream Delight</h3><p>A cool and creamy treat for sweet moments.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="desserts">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85" alt="Chocolate cake">
+            <div><span>DESSERTS</span><h3>Chocolate Cake</h3><p>A rich chocolate dessert for every celebration.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="drinks">
+            <img src="https://tse4.mm.bing.net/th/id/OIP.8NJmVSdSvbdDmeq4ijK-OAHaHa?r=0&pid=Api&h=220&P=0" alt="Fresh mocktail">
+            <div><span>DRINKS</span><h3>Signature Mocktail</h3><p>A refreshing blend with a bright, fruity flavour.</p></div>
+          </article>
+
+          <article class="menu-card reveal" data-category="drinks">
+            <img src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=700&q=85" alt="Fresh fruit drink">
+            <div><span>DRINKS</span><h3>Fresh Fruit Cooler</h3><p>A refreshing drink for a delicious day.</p></div>
+          </article>
+
+        </div>
+      </section>
+    </section>
+
+    <!-- EXPERIENCE PAGE -->
+    <section class="page inner-page" id="experience">
+      <div class="experience-hero">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=85" alt="Restaurant atmosphere">
+        <div class="inner-hero-shade"></div>
+        <div class="inner-hero-content">
+          <p class="eyebrow">MORE THAN A PLACE TO EAT</p>
+          <h1>Come for the food.<br><em>Stay for the feeling.</em></h1>
+        </div>
+      </div>
+
+      <section class="experience-content section-pad">
+        <div class="experience-text reveal">
+          <p class="eyebrow">THE EMBER EXPERIENCE</p>
+          <h2>Make room for<br><em>good moments.</em></h2>
+          <p>
+            A table full of favourites, conversations that go on and
+            an atmosphere that makes every visit feel special.
+            That's the kind of experience we want to create.
+          </p>
+          <a href="#contact" class="gold-button">GET IN TOUCH ↗</a>
+        </div>
+
+        <div class="experience-photos">
+          <img class="exp-one reveal" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=900&q=85" alt="Dining table">
+          <img class="exp-two reveal" src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=700&q=85" alt="Restaurant gathering">
+        </div>
+      </section>
+    </section>
+
+    <!-- CONTACT PAGE -->
+    <section class="page inner-page" id="contact">
+      <div class="contact-banner">
+        <p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p>
+        <h1>Let's make<br><em>it a moment.</em></h1>
+      </div>
+
+      <section class="contact-section section-pad">
+        <div class="contact-info reveal">
+          <p class="eyebrow">SAY HELLO</p>
+          <h2>Come on in.<br><em>Or say hello.</em></h2>
+          <p>Have a question or want to know more? Send us a message.</p>
+
+          <div class="contact-detail">
+            <span>VISIT US</span>
+            <p>Ajmer</p>
+          </div>
+          <div class="contact-detail">
+            <span>CALL US</span>
+            <p>7665065992</p>
+          </div>
+          <div class="contact-detail">
+            <span>EMAIL</span>
+            <p>preetichablani2006@gmail.com</p>
+          </div>
+          
+        </div>
+
+        <form class="contact-form reveal" id="contactForm">
+          <label for="name">YOUR NAME</label>
+          <input id="name" name="name" type="text" placeholder="Enter your name" required>
+
+          <label for="email">EMAIL ADDRESS</label>
+          <input id="email" name="email" type="email" placeholder="Enter your email" required>
+
+          <label for="subject">SUBJECT</label>
+          <input id="subject" name="subject" type="text" placeholder="What's this about?">
+
+          <label for="message">YOUR MESSAGE</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+
+          <button type="submit" class="gold-button">SEND MESSAGE ↗</button>
+          <p class="form-note" id="formNote">Demo contact form. Add your email in script.js to receive enquiries.</p>
+        </form>
+      </section>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 EMBER RESTAURANT. MADE WITH LOVE.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
